@@ -11,7 +11,10 @@
     "icons": "magick -background none -density 1200 src/img/hourglass.svg -resize 192x192 src/img/icon-192.png && magick -background none -density 1200 src/img/hourglass.svg -resize 512x512 src/img/icon-512.png"
   },
   "devDependencies": {
-    "@gesslar/uglier": "^2.4.1",
-    "eslint": "^10.2.1"
+    "@gesslar/uglier": "^2.4.2",
+    "eslint": "^10.17.0"
+  },
+  "allowScripts": {
+    "@gesslar/toolkit@6.0.3": true
   }
 }
